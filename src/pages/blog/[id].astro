@@ -100,20 +100,33 @@ const { Content, remarkPluginFrontmatter } = await render(entry);
 
   pre,
   code {
-    font-family: "Courier New", monospace;
-    background-color: #f4f4f4;
-    border-radius: 5px;
+    font-family:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New",
+      monospace;
+    border-radius: 6px;
   }
 
   pre {
-    padding: 10px;
+    background-color: #0b0b0b !important;
+    color: #e5e5e5;
+    border: 1px solid #262626;
+    padding: 14px 16px;
+    margin-bottom: 16px;
     overflow-x: auto;
   }
 
   code {
-    padding: 2px 4px;
+    padding: 2px 6px;
     font-size: 90%;
-    color: #d63384;
+    background-color: #1c1c1c;
+    color: var(--primary-300);
+  }
+
+  pre code {
+    padding: 0;
+    background-color: transparent;
+    color: inherit;
+    border-radius: 0;
   }
 
   img {
